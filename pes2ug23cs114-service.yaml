@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pes2ug23cs114-service
+  namespace: pes2ug23cs114-beta
+spec:
+  type: ClusterIP
+  selector:
+    app: nginx-pes2ug23cs114
+  ports:
+    - port: 80
+      targetPort: 80
